@@ -3,5 +3,5 @@
 
 Bienvenue sur le projet GMI (Glossaire Multilingue Informatisé).
 
-[Installation](https://github.com/PRJG5/gmi/wiki/Installation)
+[Installation](https://github.com/PRJG5/gmi/wiki/Installation)<br>
 [Tests](https://github.com/PRJG5/gmi/wiki/Tests)
