@@ -2,3 +2,6 @@
 
 
 Bienvenue sur le projet GMI (Glossaire Multilingue Informatisé).
+
+[Installation](https://github.com/PRJG5/gmi/wiki/Installation)
+[Tests](https://github.com/PRJG5/gmi/wiki/Tests)
