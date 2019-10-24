@@ -1,6 +1,6 @@
 # Installation
 
-0. Prérequis
+## Prérequis
 
 Nécessite :
 
@@ -9,12 +9,12 @@ Nécessite :
 * [PHP 7.3.10](https://www.php.net/downloads.php)
 * [Composer 1.9.0](https://getcomposer.org/download/)
 * [Extension Selenium pour navigateur](https://www.seleniumhq.org/download/)
+* [PHPUnit 8](https://phpunit.de/announcements/phpunit-8.html)
 
 Utilise :
 * Laravel 6.0.4
-* PHPUnit 8
 
----
+## Étapes
 
 1. Cloner le repo.
 
@@ -45,3 +45,12 @@ cp  .env.example .env
 ```bash
 php artisan key:generate
 ```
+
+---
+
+5. Base de données
+
+Si vous utilisez une base de donnée locale, comme Sqlite,<br>
+veillez à la créer et à modifier le fichier `.env` en conséquence, soit :
+* le driver de la base de donnée (DB_CONNECTION=sqlite et non mysql)
+* le nom de la base de donnée (DB_DATABASE= chemin absolu vers la base de données)
