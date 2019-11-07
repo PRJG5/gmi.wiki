@@ -70,4 +70,4 @@ et de re-créer la base de donnée (pour ajouter la nouvelle colonne à la table
 
 Vérifiez avant de merge sur le master que tous les test passent et que vous n'avez pas plus cassé le build qu'il ne l'était avant ! (Il est déjà arrivé que quelqu'un ait modifié du code, commit et merge sans vérifier si tout marchait, résultat: build cassé)
 
-Pour toute question, demandez à @BrandtMatthieu (44422)
+Pour toute question, demandez à [@BrandtMatthieu](https://github.com/BrandtMatthieu) (44422)
