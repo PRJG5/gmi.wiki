@@ -4,18 +4,18 @@ La partie API est dédiée aux pages/fragments de page accessibles vie des requ�
 
 Idéalement, toutes les routes devraient être uniquement accessibles si l'utilisateur est connecté (sauf pour la page de connexion bien sur). Si il ne l'est pas, elles redirigent vers la page de connexion.
 
-==Renommage de routes==
+## Renommage de routes
 Les routes suivantes devraient être renommées pour plus de clarté et plus de cohérence (langue de la route, casse, etc.).
 * `/searchByAuthor` => `/searchCardByAuthor`
 * `/users` => `/allUsers`
 * `/ListingUsers` => `/allUsers`
 * `/mesFiches` => `/myCards`
 
-==Suppression de routes==
+## Suppression de routes
 Les routes suivantes devraient être supprimées car elles sont redondantes.
 * `/allCards` car redondante avec `CardController@index`
 
-==Liste==
+## Liste
 **Web:**
 * `/` racine du site, redirige vers `/home`
 * `/home` page d’accueil du site
